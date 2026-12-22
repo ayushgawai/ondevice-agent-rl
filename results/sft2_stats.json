@@ -1,0 +1,18 @@
+{
+  "round": 2,
+  "tasks": 420,
+  "samples_per_task": 4,
+  "sample_success": 0.5678571428571428,
+  "tasks_solved": 340,
+  "solved_by_kind": {
+    "remind": 60,
+    "invite": 59,
+    "move": 56,
+    "cancel_call": 57,
+    "clear_except": 60,
+    "conditional": 48
+  },
+  "sampling_seconds": 2243,
+  "steps": 134,
+  "seconds": 13121
+}

@@ -1,0 +1,13 @@
+{
+  "tasks": 420,
+  "samples_per_task": 4,
+  "sample_success": 0.18035714285714285,
+  "tasks_solved": 89,
+  "kept_by_kind": {
+    "remind": 60,
+    "clear_except": 29
+  },
+  "sampling_seconds": 1672,
+  "steps": 24,
+  "seconds": 2233
+}

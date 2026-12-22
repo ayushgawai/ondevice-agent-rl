@@ -1,0 +1,18 @@
+{
+  "name": "grpo",
+  "n": 490,
+  "success": 0.7775510204081633,
+  "tokens_per_task": 88.20816326530613,
+  "tokens_per_success": 86.34120734908136,
+  "turns_per_task": 3.240816326530612,
+  "by_kind": {
+    "remind": 1.0,
+    "invite": 1.0,
+    "move": 1.0,
+    "cancel_call": 1.0,
+    "first_free": 0.0,
+    "clear_except": 1.0,
+    "conditional": 0.44285714285714284
+  },
+  "seconds": 344.2
+}

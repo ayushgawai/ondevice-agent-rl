@@ -1,0 +1,18 @@
+{
+  "name": "sft",
+  "n": 490,
+  "success": 0.7714285714285715,
+  "tokens_per_task": 128.8795918367347,
+  "tokens_per_success": 127.27777777777777,
+  "turns_per_task": 3.3938775510204082,
+  "by_kind": {
+    "remind": 1.0,
+    "invite": 1.0,
+    "move": 1.0,
+    "cancel_call": 1.0,
+    "first_free": 0.0,
+    "clear_except": 0.9571428571428572,
+    "conditional": 0.44285714285714284
+  },
+  "seconds": 440.1
+}

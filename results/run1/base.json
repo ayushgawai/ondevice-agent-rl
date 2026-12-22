@@ -1,0 +1,18 @@
+{
+  "name": "base",
+  "n": 490,
+  "success": 0.18571428571428572,
+  "tokens_per_task": 150.1326530612245,
+  "tokens_per_success": 98.5934065934066,
+  "turns_per_task": 3.6040816326530614,
+  "by_kind": {
+    "remind": 1.0,
+    "invite": 0.0,
+    "move": 0.014285714285714285,
+    "cancel_call": 0.0,
+    "first_free": 0.0,
+    "clear_except": 0.2857142857142857,
+    "conditional": 0.0
+  },
+  "seconds": 532.3
+}
